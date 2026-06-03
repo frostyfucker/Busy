@@ -1,0 +1,10 @@
+{
+  "name": "ChronosSense",
+  "description": "Visually stunning 24h sectograph overlaying intended schedules with ActivityWatch analytics and camera-based somatic logs to help log mood, stress, posturing, and luminance telemetry.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
